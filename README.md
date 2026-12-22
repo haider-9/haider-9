@@ -15,11 +15,9 @@ Building practical software, modern web applications, and backend systems.
 
 <img src="./koi/koi.gif" width="256" alt="GitHub Activity Koi"/>
 
-<br/>
+<img src="https://ghchart.rshah.org/39d353/haider-9" width="100%" alt="GitHub Contribution Calendar"/>
 
 ### Growing one contribution at a time.
-
-[![GitHub Profile](https://img.shields.io/badge/GitHub-haider--9-181818?style=flat-square&logo=github)](https://github.com/haider-9)
 
 </div>
 
@@ -29,6 +27,6 @@ Building practical software, modern web applications, and backend systems.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,python,cpp,java,cs,postgres,mongodb,git,github,linux,docker" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,python,cpp,java,cs,postgres,mongodb,git,github,linux,docker&perline=9" alt="Tech Stack"/>
 
 </div>
